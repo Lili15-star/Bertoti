@@ -16,3 +16,11 @@ Trade-offs and Costs: How an organization makes decisions, based on the lessons 
 
 *Comentário:*
 É possível dizer por meio do trecho que Engenharia de Software é muito além de código, pois se não tiver códigos bem estruturados e que estejam preparados para mudança ele não será algo produtivo e sustentável para o consumidor.
+
+*Atividade 3:*
+Citar e explicar 3 exemplos de tradeoffs em software
+Banco de dados local X Cloud
+ No local é possível mais controle, porém maior custo de infraestrutura e manutenção.
+ Banco em Cloud mais flexibilidade e escalabilidade, porém dependência do provedor e custos recorrentes.
+ Logo, o trade off é Controle × Flexibilidade/Praticidade pois o trade-off entre banco de dados local e banco em nuvem está principalmente entre controle e flexibilidade. No banco local, a empresa tem maior controle sobre sua infraestrutura, mas precisa assumir os custos e a complexidade de manutenção. Na nuvem, ela ganha flexibilidade e escalabilidade, mas passa a depender de um provedor externo. Portanto, a escolha depende do que é mais importante para o negócio.”
+
